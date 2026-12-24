@@ -1,0 +1,7 @@
+field,data_type,required,unit_or_format,description
+sample_id,String,Yes,Text,Unique sample identification
+timestamp,String,Yes,ISO 8601,Date and time of reading
+sensor,String,Yes,voltage/current/temperature,Sensor name
+value,Number,Yes,V/A/°C,Measured sensor value
+threshold,Number,Yes,Same as sensor,Reference threshold
+status,String,Yes,open/pending/closed,Current status
